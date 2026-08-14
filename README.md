@@ -3,7 +3,7 @@
 
 ### Completed ✅
 
-|# | Leetcode | Problem | Date |
+|# | Leetcode | Problem | Date |   
 |---|---|---|---|
 | 1 | 1 | Two Sum | 13/8 |
 | 2 | 217 | Contains Duplicate | 13/8 |
