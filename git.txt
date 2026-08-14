@@ -1,0 +1,4 @@
+# To push daily process directly
+git add .
+git commit -m "Day 2"
+git push
