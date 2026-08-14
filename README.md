@@ -3,7 +3,6 @@
 
 ### Completed ✅
 
-
 |# | Leetcode | Problem | Date |
 |---|---|---|---|
 | 1 | 1 | Two Sum | 13/8 |
