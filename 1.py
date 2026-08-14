@@ -1,4 +1,4 @@
-# 1. Two Sum
+# 1. Two Sum  
 
 # The optimized approach is to use a hash map.
 # Time Complexity: O(n) , Space Complexity: O(n)
