@@ -9,6 +9,8 @@
 | 2 | 217 | Contains Duplicate | 13/8 |
 | 3 | 242 | Valid Anagram | 14/8 |
 | 4 | 49 | Group Anagrams | 14/8 |
+| 5 | 347 | Top K Frequent Elements | 15/8 |
+| 6* | 238 | Product of Array Except Self | 15/8 |
 
 ## Leetcode Number
 
