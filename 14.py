@@ -36,3 +36,5 @@ class RandomizedSet(object):
 
     def getRandom(self):
         return random.choice(self.nums) # Use the random.choice() function to return a random element from the list. 
+
+# The core concept of this approach is to maintain a list to store the elements and a hash map to store the index of each element in the list. When inserting a new element, we add it to the end of the list and store its index in the hash map. When removing an element, we replace it with the last element in the list and update the index of the last element in the hash map. This allows us to achieve O(1) time complexity for insert, delete, and getRandom operations.
