@@ -24,9 +24,12 @@
 | 14 | 380 | Insert Delete GetRandom O(1) | 17/8 |
 | 15 | 41 | First Missing Positive | 18/8 |
 | 16 | 287 | Find the Duplicate Number | 18/8 |
+| 17 | 268 | Missing Number | 19/8 |
+| 18 | 349 | Intersection of Two Arrays | 19/8 |
+| 19 | 350 | Intersection of Two Arrays II | 19/8 |
 
 
-268, 349, 350, 387, 219, 220     Day-10
+387, 219, 220     Day-10
 442, 448, 485, 525, 560, 974, 930, 523, 454, 1287      Day-15   
 14, 28, 58, 67, 165, 290, 205, 819, 791, 890         Day-20 
 686, 1662, 151, 647, 459, 125, 167, 15, 11, 42           Day-25
