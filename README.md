@@ -27,10 +27,15 @@
 | 17 | 268 | Missing Number | 19/8 |
 | 18 | 349 | Intersection of Two Arrays | 19/8 |
 | 19 | 350 | Intersection of Two Arrays II | 19/8 |
+| 20 | 387 | First Unique Character in a String | 20/8 |
+| 21 | 219 | Contains Duplicate II | 20/8 |
+| 22 | 220 | Contains Duplicate III | 21/8 |
+| 23 | 442 | Find All Duplicates in an Array | 21/8 |
+| 24 | 448 | Find All Numbers Disappeared in an Array | 22/8 |
+| 25 | 485 | Find Maximum Consecutive Ones | 22/8 |
 
 
-387, 219, 220     Day-10
-442, 448, 485, 525, 560, 974, 930, 523, 454, 1287      Day-15   
+525, 560, 974, 930, 523, 454, 1287      Day-15   
 14, 28, 58, 67, 165, 290, 205, 819, 791, 890         Day-20 
 686, 1662, 151, 647, 459, 125, 167, 15, 11, 42           Day-25
 283, 27, 344, 977, 392, 680, 26, 80, 88, 16           Day-30
