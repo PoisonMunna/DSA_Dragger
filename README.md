@@ -33,9 +33,11 @@
 | 23 | 442 | Find All Duplicates in an Array | 21/8 |
 | 24 | 448 | Find All Numbers Disappeared in an Array | 22/8 |
 | 25 | 485 | Find Maximum Consecutive Ones | 22/8 |
+| 26 | 525 | Contiguous Array | 23/8 |
+| 27 | 560 | Subarray Sum Equals K | 23/8 |
 
 
-525, 560, 974, 930, 523, 454, 1287      Day-15   
+974, 930, 523, 454, 1287      Day-15   
 14, 28, 58, 67, 165, 290, 205, 819, 791, 890         Day-20 
 686, 1662, 151, 647, 459, 125, 167, 15, 11, 42           Day-25
 283, 27, 344, 977, 392, 680, 26, 80, 88, 16           Day-30
