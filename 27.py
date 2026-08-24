@@ -22,3 +22,5 @@ class Solution:
         return count
 
 # Core concept of this approach is to use a prefix sum and a hash map to keep track of the count of each prefix sum. We iterate through the array and update the prefix sum by adding the current number. If we encounter a prefix sum that minus k has been seen before, it means that there exists a subarray that sums to k. We update the count of subarrays that sum to k by adding the count of the prefix sum minus k. If we encounter a new prefix sum, we store its count in the hash map.
+
+# sum=prefix[i]−prefix[j]
