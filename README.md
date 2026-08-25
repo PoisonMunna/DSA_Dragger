@@ -37,6 +37,9 @@
 | 27 | 560 | Subarray Sum Equals K | 23/8 |
 | 28 | 974 | Subarray Sums Divisible by K | 24/8 |
 | 29 | 930 | Binary Subarrays With Sum | 24/8 |
+| 30 | 523 | Continuous Subarray Sum | 25/8 |
+| 31 | 454 | 4Sum II | 25/8 |
+| 32 | 1287 | Element Appearing More Than 25% In Sorted Array | 25/8 |
 
 
 523, 454, 1287      Day-15   
