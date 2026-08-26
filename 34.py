@@ -1,7 +1,7 @@
 # 28. Find the Index of the First Occurrence in a String
 
 # Time Complexity:  O(n + m), Space Complexity: O(m)
-# The optimal approach is using KMP (Knuth-Morris-Pratt) algorithm with LPS (Longest Prefix Suffix) array
+# The optimal approach is using KMP (Knuth-Morris-Pratt) algorithm with LPS (Longest Proper Prefix which is also a Suffix) array
 
 class Solution(object):
     def strStr(self, haystack, needle):
@@ -44,7 +44,22 @@ class Solution(object):
 
         return -1
 
+# The core concept is uses the KMP (Knuth-Morris-Pratt) algorithm, which first builds an LPS array for the needle to understand which parts of the pattern can be reused after a mismatch. During the search, when characters match, both pointers move forward; when a mismatch occurs, instead of starting the comparison again from the beginning, KMP uses j = lps[j - 1] to jump to the next possible matching position. This avoids unnecessary repeated comparisons.
 
+#----------------------------------
+# LPS (Longest Proper Prefix which is also a Suffix) stores, for each position, the length of the longest prefix that is also a suffix of the substring up to that position.
+# It helps KMP avoid starting from the beginning after a mismatch by reusing previously matched characters.
+
+# Match: needle[i] == needle[j] → increase j, store lps[i] = j, and move i forward.
+# Mismatch + j > 0: Characters don't match, but previous characters matched → set j = lps[j - 1] to find a smaller prefix; don't move i.
+# Mismatch + j == 0: Characters don't match and there is nothing to reuse → set lps[i] = 0 and move i forward.
+
+#----------------------------------
+# KMP (Knuth-Morris-Pratt) finds the first occurrence of a pattern in a string without repeatedly comparing the same characters. It uses the LPS array to know where to continue in the pattern when a mismatch occurs, giving O(n + m) time.
+
+# Match: haystack[i] == needle[j] → increase both i and j; if j == len(needle), the complete pattern is found.
+# Mismatch + j > 0: Characters don't match, but some pattern characters already matched → set j = lps[j - 1] and keep i at the same position.
+# Mismatch + j == 0: Characters don't match and nothing is matched yet → move i forward because there is no prefix to reuse.
 
 #------------------------------------------------------------------------------------------------------------------------------------------
 
