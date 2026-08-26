@@ -40,9 +40,10 @@
 | 30 | 523 | Continuous Subarray Sum | 25/8 |
 | 31 | 454 | 4Sum II | 25/8 |
 | 32 | 1287 | Element Appearing More Than 25% In Sorted Array | 25/8 |
+| 33 | 14 | Longest Common Prefix | 26/8 |
+| 34 | 28 | Find the Index of the First Occurrence in a String | 26/8 |
 
 
-523, 454, 1287      Day-15   
 14, 28, 58, 67, 165, 290, 205, 819, 791, 890         Day-20 
 686, 1662, 151, 647, 459, 125, 167, 15, 11, 42           Day-25
 283, 27, 344, 977, 392, 680, 26, 80, 88, 16           Day-30
