@@ -1,7 +1,7 @@
-# 58. Length of Last Word
+# 67. Add Binary
 
-# Time Complexity: O(n), Space Complexity: O(1)
-# The optimal approach is to use one pointer moving backward and a counter to find the length of the last word without splitting or creating extra strings.
+# Time Complexity: O(n + m), Space Complexity: O(n + m)
+# The optimal approach is to use two pointers from the end + one carry variable to add the binary digits without converting the entire strings into decimal numbers.
 
 class Solution(object):
     def addBinary(self, a, b):
@@ -24,4 +24,4 @@ class Solution(object):
 
         return ''.join(result[::-1]) # return result in reverse beecause it store in reverse
 
-# The core concept is start from the end of the string, skip any trailing spaces, and then count characters until you reach another space or the beginning of the string.
+# The core concept is to add two binary strings from right to left, just like normal addition, while keeping track of a carry. For each position, add the two digits and the carry; the result digit is total % 2 and the new carry is total // 2.

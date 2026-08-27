@@ -1,7 +1,8 @@
-# 28. Find the Index of the First Occurrence in a String
+# 58. Length of Last Word
 
-# Time Complexity: O(n + m), Space Complexity: O(m)
-# The optimal approach is to use the KMP algorithm with an LPS array to skip unnecessary comparisons.
+# Time Complexity: O(n), Space Complexity: O(1)
+# The optimal approach is to use one pointer moving backward and a counter to find the length of the last word without splitting or creating extra strings.
+
 class Solution(object):
     def lengthOfLastWord(self, s):
         i=len(s)-1
@@ -18,5 +19,5 @@ class Solution(object):
         
         return count
 
-# The core concept is to find where needle first appears in haystack while avoiding repeated comparisons; KMP uses the LPS array to know how far to move the pattern after a mismatch instead of starting from the beginning.
+# The core concept is start from the end of the string, skip any trailing spaces, and then count characters until you reach another space or the beginning of the string.
 

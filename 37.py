@@ -1,7 +1,7 @@
-# 67. Add Binary
+# 165. Compare Version Numbers
 
-# Time Complexity: O(n + m), Space Complexity: O(n + m)
-# The optimal approach is to use two pointers from the end + one carry variable to add the binary digits without converting the entire strings into decimal numbers.
+# Time Complexity: O(n + m), Space Complexity: O(1)
+# The optimal approach is to use two pointers to extract and compare each version section one by one without converting the entire strings into arrays.
 
 class Solution(object):
     def compareVersion(self, version1, version2):
@@ -37,4 +37,4 @@ class Solution(object):
 
         return 0 # if same
 
-# The core concept is to add two binary strings from right to left, just like normal addition, while keeping track of a carry. For each position, add the two digits and the carry; the result digit is total % 2 and the new carry is total // 2.
+# The core concept is to compare the version numbers section by section, where each section is the number between two dots (.); leading zeros don't matter, and missing sections are treated as 0.
