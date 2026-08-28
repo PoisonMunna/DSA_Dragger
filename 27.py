@@ -17,7 +17,7 @@ class Solution:
             if prefix - k in mp: # If the prefix sum minus k has been seen before, it means there exists a subarray that sums to k
                 count += mp[prefix - k] # Update the count of subarrays that sum to k by adding the count of the prefix sum minus k
 
-            mp[prefix] = mp.get(prefix, 0) + 1 # Store the count of the current prefix sum in the hash map
+            mp[prefix] = mp.get(prefix, 0) + 1 # Store the count of the current prefix sum in the hash map 
 
         return count
 
