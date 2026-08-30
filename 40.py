@@ -3,7 +3,7 @@
 # Time Complexity: O(n), Space Complexity: O(n)
 # The optimal approach is used a set for banned words, a hash map to count non-banned words.
 
-import re # For regular expression
+import re # For regular expression 
 class Solution(object):
     def mostCommonWord(self, paragraph, banned):
         banned = set(banned) # Set for banned words

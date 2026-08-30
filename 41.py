@@ -5,7 +5,7 @@
 
 class Solution:
     def customSortString(self, order, s):
-        count = {}
+        count = {} 
 
         for ch in s: # Hash mapping the 's' array elements.
             count[ch] = count.get(ch, 0) + 1
