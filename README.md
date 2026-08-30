@@ -47,8 +47,12 @@
 | 37 | 165 | Compare Version Numbers | 27/8 |
 | 38 | 290 | Word Pattern | 27/8 |
 | 39 | 205 | Isomorphic Strings | 27/8 |
-| 40 | 819 | Most Common Word | 27/8 |
-| 41 | 791 | Custom Sort String | 27/8 |
+| 40 | 819 | Most Common Word | 28/8 |
+| 41 | 791 | Custom Sort String | 28/8 |
+| 42 | 890 | Find and Replace Pattern | 29/8 |
+| 43 | 686 | Repeated String Match | 29/8 |
+| 44 | 1662 | Check If Two String Arrays are Equivalent | 30/8 |
+| 45 | 151 | Reverse Words in a String | 30/8 |
 
 
  890         Day-20 
