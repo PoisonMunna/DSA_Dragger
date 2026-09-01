@@ -53,11 +53,18 @@
 | 43 | 686 | Repeated String Match | 29/8 |
 | 44 | 1662 | Check If Two String Arrays are Equivalent | 30/8 |
 | 45 | 151 | Reverse Words in a String | 30/8 |
-260,137
+| 46 | 647 | Palindromic Substrings | 31/8 |
+| 47 | 459 | Repeated Substring Pattern | 31/8 |
+| 48- | 137 | Single Number II | 31/8 |
+| 49- | 260 | Single Number III | 31/8 |
+| 50 | 88 | Merge Sorted Array | 1/9 |
+| 51 | 125 | Valid Palindrome | 1/9 |
+| 52 | 167 | Two Sum II - Input Array Is Sorted | 1/9 |
 
 
-647, 459, 125, 167, 15, 11, 42           Day-25
-283, 27, 344, 977, 392, 680, 26, 80, 88, 16           Day-30
+
+ 15, 11, 42           Day-25
+283, 27, 344, 977, 392, 680, 26, 80, 16           Day-30
 3, 121, 209, 424, 567, 438, 76, 239, 1004, 904         Day-35
 1456, 1208, 1423, 713, 1876, 20, 155, 150, 739, 496       Day-40
 503, 84, 85, 71, 394, 224, 227, 853, 402, 316            Day-45
