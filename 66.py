@@ -27,3 +27,11 @@ class Solution(object):
         # map(str, result) means , apply str() to every element inside result.
 
 # The core concept is to simulate the multiplication we do by hand. Multiply every digit of num1 with every digit of num2 and place the result at positions i + j and i + j + 1. % 10 keeps the current digit, while // 10 carries the extra value to the left. Finally, remove leading zeros and convert the array into a string.
+
+#-------------------------------------------------------------------------------------------------------------------------------------------
+
+# inbuilt function
+
+class Solution(object):
+    def multiply(self, num1, num2):
+        return str(int(num1) * int(num2))
