@@ -74,9 +74,13 @@
 | 64- | 796 | Rotate String | 4/9 |
 | 65- | 189 | Rotate Array | 4/9 |
 | 66 | 43 | Multiply Strings | 4/9 |
+| 67 | 977 | Squares of a Sorted Array | 5/9 |
+| 68 | 392 | Is Subsequence | 5/9 |
+| 69- | 2390 | Removing Stars From a String | 5/9 |
+| 70- | 3875 | Construct Uniform Parity Array I | 5/9 |
 
 
-27, 344, 977, 392, 680, 26, 80         Day-30
+680, 26, 80         Day-30
 3, 121, 209, 424, 567, 438, 76, 239, 1004, 904         Day-35
 1456, 1208, 1423, 713, 1876, 20, 155, 150, 739, 496       Day-40
 503, 84, 85, 71, 394, 224, 227, 853, 402, 316            Day-45
