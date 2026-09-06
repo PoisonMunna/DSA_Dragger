@@ -78,9 +78,13 @@
 | 68 | 392 | Is Subsequence | 5/9 |
 | 69- | 2390 | Removing Stars From a String | 5/9 |
 | 70- | 3875 | Construct Uniform Parity Array I | 5/9 |
+| 71 | 680 | Valid Palindrome II| 6/9 |
+| 72 | 26 | Remove Duplicates from Sorted Array | 6/9 |
+| 73- | 80 | Remove Duplicates from Sorted Array II | 6/9 |
+| 74- | 628 | Maximum Product of Three Numbers | 6/9 |
+| 75- | 3876 | Construct Uniform Parity Array II | 6/9 |
 
 
-680, 26, 80         Day-30
 3, 121, 209, 424, 567, 438, 76, 239, 1004, 904         Day-35
 1456, 1208, 1423, 713, 1876, 20, 155, 150, 739, 496       Day-40
 503, 84, 85, 71, 394, 224, 227, 853, 402, 316            Day-45
@@ -151,7 +155,6 @@
 
 ### 14. Backtracking — 15
 78, 90, 46, 47, 39, 40, 77, 17, 22, 79, 131, 51, 52, 37, 93
-
 
 ### 15. Trie — 5
 648, 677, 720, 1268, 676
