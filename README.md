@@ -83,6 +83,10 @@
 | 73- | 80 | Remove Duplicates from Sorted Array II | 6/9 |
 | 74- | 628 | Maximum Product of Three Numbers | 6/9 |
 | 75- | 3876 | Construct Uniform Parity Array II | 6/9 |
+| 76 | 3 | Longest Substring Without Repeating Characters | 7/9 |
+| 77 | 121 |  Best Time to Buy and Sell Stock | 7/9 |
+| 78 | 209 |  Minimum Size Subarray Sum | 8/9 |
+| 79 | 424 | Longest Repeating Character Replacement | 8/9 |
 
 
 3, 121, 209, 424, 567, 438, 76, 239, 1004, 904         Day-35
