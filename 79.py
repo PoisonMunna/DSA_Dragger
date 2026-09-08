@@ -1,3 +1,5 @@
+# 424. Longest Repeating Character Replacement
+
 # Time Complexity: O(n) , Space Complexity: O(1)
 # The optimal approach is using HashMap of current + sliding window
 
