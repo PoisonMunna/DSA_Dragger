@@ -87,9 +87,11 @@
 | 77 | 121 |  Best Time to Buy and Sell Stock | 7/9 |
 | 78 | 209 |  Minimum Size Subarray Sum | 8/9 |
 | 79 | 424 | Longest Repeating Character Replacement | 8/9 |
+| 80 | 567 | Permutation in String | 9/9 |
+| 81 | 428 | Find All Anagrams in a String | 9/9 |
 
 
-3, 121, 209, 424, 567, 438, 76, 239, 1004, 904         Day-35
+ 76, 239, 1004, 904         Day-35
 1456, 1208, 1423, 713, 1876, 20, 155, 150, 739, 496       Day-40
 503, 84, 85, 71, 394, 224, 227, 853, 402, 316            Day-45
 704, 35, 278, 153, 33, 81, 74, 875, 1011, 410            Day-50
