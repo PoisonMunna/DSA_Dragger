@@ -21,7 +21,7 @@ class Solution(object):
                     zeros-=1
                 left+=1
 
-            # max
+            # max value store in ans
             x = right - left + 1
             if x>ans:
                 ans=x
