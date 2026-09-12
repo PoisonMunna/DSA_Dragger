@@ -89,9 +89,17 @@
 | 79 | 424 | Longest Repeating Character Replacement | 8/9 |
 | 80 | 567 | Permutation in String | 9/9 |
 | 81 | 428 | Find All Anagrams in a String | 9/9 |
+| 82 | 76 | Minimum Window Substring | 10/9 |
+| 83 | 239 | Sliding Window Maximum | 10/9 |
+| 84 | 1004 | Max Consecutive Ones III | 11/9 |
+| 85 | 904 | Fruit Into Baskets | 11/9 |
+| 86 | 1456 | Maximum Number of Vowels in a Substring of Given Length | 12/9 |
+| 87 | 1208 | Get Equal Substrings Within Budget | 12/9 |
+| 88 | 1423 | Maximum Points You Can Obtain from Cards | 12/9 |
+| 89 | 713 | Subarray Product Less Than K | 12/9 |
+| 90 | 1876 | Substrings of Size Three with Distinct Characters | 12/9 |
 
 
- 76, 239, 1004, 904         Day-35
 1456, 1208, 1423, 713, 1876, 20, 155, 150, 739, 496       Day-40
 503, 84, 85, 71, 394, 224, 227, 853, 402, 316            Day-45
 704, 35, 278, 153, 33, 81, 74, 875, 1011, 410            Day-50
