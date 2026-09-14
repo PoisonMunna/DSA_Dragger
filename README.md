@@ -100,6 +100,8 @@
 | 90 | 1876 | Substrings of Size Three with Distinct Characters | 12/9 |
 | 91 | 20 | Valid Parentheses | 13/9 |
 | 92 | 155 | Min Stack | 13/9 |
+| 93 | 150 | Evaluate Reverse Polish Notation | 14/9 |
+| 94 | 739 | Daily Temperatures | 14/9 |
 
 
 150, 739, 496       Day-40
