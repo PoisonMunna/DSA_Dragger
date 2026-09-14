@@ -102,7 +102,7 @@
 | 92 | 155 | Min Stack | 13/9 |
 | 93 | 150 | Evaluate Reverse Polish Notation | 14/9 |
 | 94 | 739 | Daily Temperatures | 14/9 |
-| 94 | 496 | Next Greater Element I | 14/9 |
+| 95 | 496 | Next Greater Element I | 14/9 |
 
 
 503, 84, 85, 71, 394, 224, 227, 853, 402, 316            Day-45
