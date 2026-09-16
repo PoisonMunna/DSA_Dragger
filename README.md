@@ -106,6 +106,7 @@
 | 96 | 503 | Next Greater Element II | 15/9 |
 | 97 | 84 | Largest Rectangle in Histogram | 15/9 |
 | 98 | 85 | Maximal Rectangle | 16/9 |
+| 99 | 71 | Simplify Path | 16/9 |
 
 
 503, 84, 85, 71, 394, 224, 227, 853, 402, 316            Day-45
