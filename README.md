@@ -103,6 +103,9 @@
 | 93 | 150 | Evaluate Reverse Polish Notation | 14/9 |
 | 94 | 739 | Daily Temperatures | 14/9 |
 | 95 | 496 | Next Greater Element I | 14/9 |
+| 96 | 503 | Next Greater Element II | 15/9 |
+| 97 | 84 | Largest Rectangle in Histogram | 15/9 |
+| 98 | 85 | Maximal Rectangle | 16/9 |
 
 
 503, 84, 85, 71, 394, 224, 227, 853, 402, 316            Day-45
