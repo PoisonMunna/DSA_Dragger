@@ -109,11 +109,12 @@
 | 99 | 71 | Simplify Path | 16/9 |
 | 100 | 394 | Decode String | 17/9 |
 | 101 | 224 | Basic Calculator | 17/9 |
-| 102 | 227 | Basic Calculator II | 17/9 |
-| 103 | 853 | Car Fleet  | 17/9 |
+| 102 | 227 | Basic Calculator II | 18/9 |
+| 103 | 853 | Car Fleet  | 18/9 |
+| 104 | 402 | Remove K Digits | 19/9 |
+| 105 | 316 | Remove Duplicate Letters | 19/9 |
 
 
- 402, 316            Day-45
 704, 35, 278, 153, 33, 81, 74, 875, 1011, 410            Day-50
 4, 34, 69, 367, 540, 206, 21, 141, 142, 876              Day-55
 19, 24, 143, 25, 138, 92, 234, 160, 2, 23                Day-60
