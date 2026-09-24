@@ -115,10 +115,22 @@
 | 105 | 316 | Remove Duplicate Letters | 19/9 |
 | 106 | 704 | Binary Search | 20/9 |
 | 107 | 35 | Search Insert Position | 20/9 |
+| 108 | 278 | First Bad Version | 21/9 |
+| 109 | 153 | Find Minimum in Rotated Sorted Array | 21/9 |
+| 110 | 33 | Search in Rotated Sorted Array | 21/9 |
+| 111 | 81 | Search in Rotated Sorted Array II | 22/9 |
+| 112 | 74 | Search a 2D Matrix | 22/9 |
+| 113 | 875 | Koko Eating Bananas | 22/9 |
+| 114 | 1011 | Capacity To Ship Packages Within D Days | 22/9 |
+| 115 | 410 | Split Array Largest Sum | 23/9 |
+| 116 | 4 | Median of Two Sorted Arrays | 23/9 |
+| 117 | 34 | Find First and Last Position of Element in Sorted Array | 23/9 |
+| 118 | 69 | Sqrt(x) | 23/9 |
+| 119 | 367 | Valid Perfect Square | 23/9 |
+| 120 | 540 | Single Element in a Sorted Array | 23/9 |
 
 
-278, 153, 33, 81, 74, 875, 1011, 410            Day-50
-4, 34, 69, 367, 540, 206, 21, 141, 142, 876              Day-55
+ 206, 21, 141, 142, 876              Day-55
 19, 24, 143, 25, 138, 92, 234, 160, 2, 23                Day-60
 61, 86, 328, 82, 83, 147, 148, 430, 104, 100             Day-65
 226, 101, 102, 199, 144, 94, 145, 105, 106, 112          Day-70
