@@ -128,9 +128,12 @@
 | 118 | 69 | Sqrt(x) | 23/9 |
 | 119 | 367 | Valid Perfect Square | 23/9 |
 | 120 | 540 | Single Element in a Sorted Array | 23/9 |
+| 121 | 540 | Reverse Linked List | 24/9 |
+| 122 | 206 | Merge Two Sorted List | 24/9 |
+| 123 | 141 | Linked List Cycle | 25/9 |
+| 124 | 142 | Linked List Cycle II | 25/9 |
 
-
- 206, 21, 141, 142, 876              Day-55
+876              Day-55
 19, 24, 143, 25, 138, 92, 234, 160, 2, 23                Day-60
 61, 86, 328, 82, 83, 147, 148, 430, 104, 100             Day-65
 226, 101, 102, 199, 144, 94, 145, 105, 106, 112          Day-70
