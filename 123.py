@@ -1,7 +1,7 @@
 # 141. Linked List Cycle
 
 # Time Complexity: O(n), Space Complexity: O(1)
-# The optimal approach is Linked List
+# The optimal approach is Linked List (fast and slow pointers)
 
 class Solution:
     def hasCycle(self, head):

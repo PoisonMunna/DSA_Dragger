@@ -1,7 +1,7 @@
 # 876. Middle of the Linked List
 
 # Time Complexity: O(n), Space Complexity: O(1)
-# The optimal approach is Linked List
+# The optimal approach is Linked List (fast and slow pointers)
 
 class Solution:
     def midlleNode(self, head):
