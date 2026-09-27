@@ -1,4 +1,4 @@
-# 19. Remove Nth Node From End of List
+# 24. Swap Nodes in Pairs
 
 # Time Complexity: O(n), Space Complexity: O(1)
 # The optimal approach is Linked List
