@@ -132,9 +132,13 @@
 | 122 | 206 | Merge Two Sorted List | 24/9 |
 | 123 | 141 | Linked List Cycle | 25/9 |
 | 124 | 142 | Linked List Cycle II | 25/9 |
+| 125 | 19 | Remove Nth Node From End of List | 26/9 |
+| 126 | 24 | Swap Nodes in Pairs | 26/9 |
+| 126 | 143 | Reorder List | 27/9 |
+| 127 | 25 | Reverse Nodes in k-Group | 27/9 |
 
 
-19, 24, 143, 25, 138, 92, 234, 160, 2, 23                Day-60
+138, 92, 234, 160, 2, 23                Day-60
 61, 86, 328, 82, 83, 147, 148, 430, 104, 100             Day-65
 226, 101, 102, 199, 144, 94, 145, 105, 106, 112          Day-70
 113, 124, 543, 572, 235, 98, 230, 700,701,450            Day-75
