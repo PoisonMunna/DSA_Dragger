@@ -132,10 +132,13 @@
 | 122 | 206 | Merge Two Sorted List | 24/9 |
 | 123 | 141 | Linked List Cycle | 25/9 |
 | 124 | 142 | Linked List Cycle II | 25/9 |
-| 125 | 19 | Remove Nth Node From End of List | 26/9 |
-| 126 | 24 | Swap Nodes in Pairs | 26/9 |
-| 126 | 143 | Reorder List | 27/9 |
-| 127 | 25 | Reverse Nodes in k-Group | 27/9 |
+| 125 | 876 | Middle of the Linked List | 25/9 |
+| 126 | 19 | Remove Nth Node From End of List | 26/9 |
+| 127 | 24 | Swap Nodes in Pairs | 26/9 |
+| 128 | 143 | Reorder List | 27/9 |
+| 129 | 25 | Reverse Nodes in k-Group | 27/9 |
+| 130 | 138 | Copy List with Random Pointer | 28/9 |
+| 131 | 92 | Reverse Linked List II | 28/9 | 
 
 
 138, 92, 234, 160, 2, 23                Day-60
