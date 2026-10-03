@@ -139,10 +139,21 @@
 | 129 | 25 | Reverse Nodes in k-Group | 27/9 |
 | 130 | 138 | Copy List with Random Pointer | 28/9 |
 | 131 | 92 | Reverse Linked List II | 28/9 | 
+| 132 | 234 | Palindrome Linked List | 29/9 |
+| 133 | 160 | Intersection of Two Linked Lists | 29/9 |
+| 134 | 2 | Add Two Numbers | 30/9 |
+| 135 | 23 | Merge k Sorted Lists | 30/9 |
+| 136 | 61 | Rotate List | 30/10 |
+| 137 | 86 | Partition List | 1/10 |
+| 138 | 328 | Odd Even Linked List | 1/10 |
+| 139 | 82 | Remove Duplicates from Sorted List II | 1/10 |
+| 140 | 83 | Remove Duplicates from Sorted List | 2/10 |
+| 141 | 147 | Insertion Sort List | 2/10 |
+| 142 | 148 | Sort List | 3/10 |
+| 143 | 430 | Flatten a Multilevel Doubly Linked List | 3/10 |
 
 
-138, 92, 234, 160, 2, 23                Day-60
-61, 86, 328, 82, 83, 147, 148, 430, 104, 100             Day-65
+104, 100             Day-65
 226, 101, 102, 199, 144, 94, 145, 105, 106, 112          Day-70
 113, 124, 543, 572, 235, 98, 230, 700,701,450            Day-75
 208, 211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
