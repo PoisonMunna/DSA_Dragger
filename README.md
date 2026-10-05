@@ -151,6 +151,8 @@
 | 141 | 147 | Insertion Sort List | 2/10 |
 | 142 | 148 | Sort List | 3/10 |
 | 143 | 430 | Flatten a Multilevel Doubly Linked List | 3/10 |
+| 144 | 104 | Maximum Depth of Binary Tree | 4/10 |
+| 145 | 100 | Same Tree | 4/10 |
 
 
 
