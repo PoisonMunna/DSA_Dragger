@@ -153,10 +153,12 @@
 | 143 | 430 | Flatten a Multilevel Doubly Linked List | 3/10 |
 | 144 | 104 | Maximum Depth of Binary Tree | 4/10 |
 | 145 | 100 | Same Tree | 4/10 |
+| 146 | 226 | Invert Binary Tree | 5/10 |
+| 147 | 101 | Symmetric Tree | 5/10 |
+| 148 | 102 | Binary Tree Level Order Traversal | 5/10 |
 
 
 
-104, 100             Day-65
 226, 101, 102, 199, 144, 94, 145, 105, 106, 112          Day-70
 113, 124, 543, 572, 235, 98, 230, 700,701,450            Day-75
 208, 211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
