@@ -156,10 +156,14 @@
 | 146 | 226 | Invert Binary Tree | 5/10 |
 | 147 | 101 | Symmetric Tree | 5/10 |
 | 148 | 102 | Binary Tree Level Order Traversal | 5/10 |
+| 149 | 199 | Binary Tree Right Side View | 6/10 |
+| 150 | 144 | Binary Tree Preorder Traversal | 6/10 |
+| 150 | 94 | Binary Tree Inorder Traversal | 7/10 |
+| 150 | 145 | Binary Tree Postorder Traversal | 7/10 |
 
 
 
-226, 101, 102, 199, 144, 94, 145, 105, 106, 112          Day-70
+ 105, 106, 112          Day-70
 113, 124, 543, 572, 235, 98, 230, 700,701,450            Day-75
 208, 211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
 508, 215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
