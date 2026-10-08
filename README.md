@@ -158,8 +158,8 @@
 | 148 | 102 | Binary Tree Level Order Traversal | 5/10 |
 | 149 | 199 | Binary Tree Right Side View | 6/10 |
 | 150 | 144 | Binary Tree Preorder Traversal | 6/10 |
-| 150 | 94 | Binary Tree Inorder Traversal | 7/10 |
-| 150 | 145 | Binary Tree Postorder Traversal | 7/10 |
+| 151 | 94 | Binary Tree Inorder Traversal | 7/10 |
+| 152 | 145 | Binary Tree Postorder Traversal | 7/10 |
 
 
 
