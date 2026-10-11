@@ -160,12 +160,14 @@
 | 150 | 144 | Binary Tree Preorder Traversal | 6/10 |
 | 151 | 94 | Binary Tree Inorder Traversal | 7/10 |
 | 152 | 145 | Binary Tree Postorder Traversal | 7/10 |
+| 153 | 105 | Construct Binary Tree from Preorder and Inorder Traversal | 8/10 |
+| 154 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | 8/10 |
+| 155 | 112 | Path Sum | 9/10 |
+| 156 | 113 | Path Sum II | 9/10 |
 
 
 
-
- 105, 106, 112          Day-70
-113, 124, 543, 572, 235, 98, 230, 700,701,450            Day-75
+  124, 543, 572, 235, 98, 230, 700,701,450            Day-75
 208, 211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
 508, 215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
 767, 502, 621, 56, 57,986, 252,253, 1288, 759            Day-90
