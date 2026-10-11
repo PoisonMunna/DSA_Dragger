@@ -164,10 +164,14 @@
 | 154 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | 8/10 |
 | 155 | 112 | Path Sum | 9/10 |
 | 156 | 113 | Path Sum II | 9/10 |
+| 157 | 124 | Binary Tree Maximum Path Sum | 10/10 |
+| 158 | 543 | Diameter of Binary Tree | 10/10 |
+| 159 | 572 | Subtree of Another Tree | 11/10 |
+| 160 | 235 | Lowest Common Ancestor of a Binary Search Tree | 11/10 |
 
 
 
-  124, 543, 572, 235, 98, 230, 700,701,450            Day-75
+98, 230, 700,701,450            Day-75
 208, 211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
 508, 215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
 767, 502, 621, 56, 57,986, 252,253, 1288, 759            Day-90
