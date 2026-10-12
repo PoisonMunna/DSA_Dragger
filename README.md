@@ -168,10 +168,12 @@
 | 158 | 543 | Diameter of Binary Tree | 10/10 |
 | 159 | 572 | Subtree of Another Tree | 11/10 |
 | 160 | 235 | Lowest Common Ancestor of a Binary Search Tree | 11/10 |
+| 161 | 98 | Validate Binary Search Tree | 12/10 |
+| 162- | 98 | Find Peak Element | 12/10 |
+| 163 | 230 | Kth Smallest Element in a BST | 12/10 |
 
 
-
-98, 230, 700,701,450            Day-75
+700,701,450            Day-75
 208, 211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
 508, 215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
 767, 502, 621, 56, 57,986, 252,253, 1288, 759            Day-90
