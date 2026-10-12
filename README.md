@@ -171,6 +171,10 @@
 | 161 | 98 | Validate Binary Search Tree | 12/10 |
 | 162- | 98 | Find Peak Element | 12/10 |
 | 163 | 230 | Kth Smallest Element in a BST | 12/10 |
+| 164- | 633 | Sum of Square Numbers | 12/10 |
+| 165- | 2351 | First Letter to Appear Twice | 12/10 |
+| 166- | 1342 | Number of Steps to Reduce a Number to Zero | 12/10 |
+
 
 
 700,701,450            Day-75
