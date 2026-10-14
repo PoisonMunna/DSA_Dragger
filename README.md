@@ -176,11 +176,12 @@
 | 166- | 1342 | Number of Steps to Reduce a Number to Zero | 12/10 |
 | 167 | 700 | Search in a Binary Search Tree | 13/10 |
 | 168 | 701 | Insert into a Binary Search Tree | 13/10 |
+| 169 | 450 | Delete Node in a BST | 14/10 |
+| 170 | 208 | Implement Trie (Prefix Tree) | 14/10 |
 
 
 
-450            Day-75
-208, 211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
+211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
 508, 215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
 767, 502, 621, 56, 57,986, 252,253, 1288, 759            Day-90
 2406, 55, 45, 134, 135, 406, 435, 452, 763, 678            Day-95
