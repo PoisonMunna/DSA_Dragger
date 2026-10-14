@@ -174,10 +174,12 @@
 | 164- | 633 | Sum of Square Numbers | 12/10 |
 | 165- | 2351 | First Letter to Appear Twice | 12/10 |
 | 166- | 1342 | Number of Steps to Reduce a Number to Zero | 12/10 |
+| 167 | 700 | Search in a Binary Search Tree | 13/10 |
+| 168 | 701 | Insert into a Binary Search Tree | 13/10 |
 
 
 
-700,701,450            Day-75
+450            Day-75
 208, 211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
 508, 215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
 767, 502, 621, 56, 57,986, 252,253, 1288, 759            Day-90
