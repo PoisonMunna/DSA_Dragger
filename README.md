@@ -178,11 +178,25 @@
 | 168 | 701 | Insert into a Binary Search Tree | 13/10 |
 | 169 | 450 | Delete Node in a BST | 14/10 |
 | 170 | 208 | Implement Trie (Prefix Tree) | 14/10 |
+| 171 | 211 | Design Add and Search Words Data Structure | 15/10 |
+| 172 | 212 | Word Search II | 15/10 |
+| 173 | 297 | Serialize and Deserialize Binary Tree | 16/10 |
+| 174 | 236 | Lowest Common Ancestor of a Binary Tree | 16/10 |
+| 175 | 108 | Convert Sorted Array to Binary Search Tree | 17/10 |
+| 176 | 114 | Flatten Binary Tree to Linked List | 17/10 |
+| 177 | 662 | Maximum Width of Binary Tree | 18/10 |
+| 178 | 958 | Check Completeness of a Binary Tree | 18/10 |
+| 179 | 437 | Path Sum III | 19/10 |
+| 180 | 508 | Most Frequent Subtree Sum | 19/10 |
+| 181 | 215 | Kth Largest Element in an Array | 20/10 |
+| 182 | 295 | Find Median from Data Stream | 20/10 |
+| 183 | 703 | Kth Largest Element in a Stream | 21/10 |
+| 184 | 973 | K Closest Points to Origin | 21/10 |
+| 185 | 1046 | Last Stone Weight  | 22/10 |
+| 186* | 1167 | Minimum Cost to Connect Sticks | 22/10 |
 
 
-
-211, 212, 297, 236, 108, 114, 662, 958, 437         Day-80
-508, 215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
+215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
 767, 502, 621, 56, 57,986, 252,253, 1288, 759            Day-90
 2406, 55, 45, 134, 135, 406, 435, 452, 763, 678            Day-95
 1029, 1221, 1400, 191, 338, 190, 461, 477, 201, 89        Day-100
