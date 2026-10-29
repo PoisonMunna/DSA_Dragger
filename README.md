@@ -194,10 +194,15 @@
 | 184 | 973 | K Closest Points to Origin | 21/10 |
 | 185 | 1046 | Last Stone Weight  | 22/10 |
 | 186* | 1167 | Minimum Cost to Connect Sticks | 22/10 |
+| 187 | 378 | Kth Smallest Element in a Sorted Matrix | 23/10 |
+| 188 | 373 | Find K Pairs with Smallest Sums | 23/10 |
+| 189 | 692 | Top K Frequent Words | 24/10 |
+| 190 | 767 | Reorganize String | 24/10 |
+| 191 | 502 | IPO | 25/10 |
+| 192 | 621 | Task Scheduler | 25/10 |
 
 
-215, 295, 703, 973, 1046, 1167, 378, 373, 692       Day-85
-767, 502, 621, 56, 57,986, 252,253, 1288, 759            Day-90
+56, 57,986, 252,253, 1288, 759            Day-90
 2406, 55, 45, 134, 135, 406, 435, 452, 763, 678            Day-95
 1029, 1221, 1400, 191, 338, 190, 461, 477, 201, 89        Day-100
 371,200, 133, 207,210, 417, 130, 695, 733, 994              Day-105
