@@ -200,11 +200,29 @@
 | 190 | 767 | Reorganize String | 24/10 |
 | 191 | 502 | IPO | 25/10 |
 | 192 | 621 | Task Scheduler | 25/10 |
+| 193 | 56 | Merge Intervals | 26/10 |
+| 194 | 57 | Insert Interval | 26/10 |
+| 195 | 986 | Interval List Intersections | 27/10 |
+| 196* | 252 | Meeting Rooms | 27/10 |
+| 197* | 253 | Meeting Rooms II | 28/10 |
+| 198 | 1288 | Remove Covered Intervals | 28/10 |
+| 199* | 759 | Employee Free Time | 29/10 |
+| 200 | 2406 | Divide Intervals Into Minimum Number of Groups | 29/10 |
+| 201 | 55 | Jump Game | 30/10 |
+| 202 | 45 | Jump Game II | 30/10 |
+| 203 | 134 | Gas Station | 01/11 |
+| 204 | 135 | Candy | 01/11 |
+| 205 | 406 | Queue Reconstruction by Height | 02/11 |
+| 206 | 435 | Non-overlapping Intervals | 02/11 |
+| 207 | 452 | Minimum Number of Arrows to Burst Balloons | 03/11 |
+| 208 | 763 | Partition Labels | 03/11 |
+| 209 | 678 | Valid Parenthesis String | 04/11 |
+| 210 | 1029 | Two City Scheduling | 04/11 |
+| 211 | 1221 | Split a String in Balanced Strings | 05/11 |
+| 212 | 1400 | Construct K Palindrome Strings | 05/11 |
 
 
-56, 57,986, 252,253, 1288, 759            Day-90
-2406, 55, 45, 134, 135, 406, 435, 452, 763, 678            Day-95
-1029, 1221, 1400, 191, 338, 190, 461, 477, 201, 89        Day-100
+ 191, 338, 190, 461, 477, 201, 89        Day-100
 371,200, 133, 207,210, 417, 130, 695, 733, 994              Day-105
 542, 547, 785, 797, 802, 841, 743, 787, 399, 684            Day-110
 685, 721, 127, 126, 934, 1091, 329,1129, 1466, 78           Day-115
