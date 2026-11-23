@@ -1,5 +1,5 @@
 # 1342. Number of Steps to Reduce a Number to Zero
-
+ 
 # The optimal approach is bit manipulation
 # Complexity: Time: O(log n), Space: O(1)
 

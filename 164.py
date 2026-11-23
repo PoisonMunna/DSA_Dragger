@@ -1,4 +1,4 @@
-# 633. Sum of Square Numbers
+# 633. Sum of Square Numbers 
 
 # Complexity: Time : O(sqrt{c}), space : O(1)
 # The optimal approach is Binary Search

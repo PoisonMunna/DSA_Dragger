@@ -1,4 +1,4 @@
-# 2351. First Letter to Appear Twice
+# 2351. First Letter to Appear Twice 
 
 # The optimal approach is sort and seen
 # Complexity: Time: O(n), space: O(1)
