@@ -250,7 +250,7 @@
 | 240 | 685 | Redundant Connection II | 18/11 |
 | 241 | 721 | Accounts Merge | 19/11 |
 | 242 | 127 | Word Ladder | 19/11 |
-| 243 | 126 | Word Ladder II | 20/11 |
+| 243 | 126 | Word Ladder II | 20/11 (100th day) |
 | 244 | 934 | Shortest Bridge | 20/11 |
 | 245 | 1091 | Shortest Path in Binary Matrix | 21/11 |
 | 246 | 329 | Longest Increasing Path in a Matrix | 21/11 |
@@ -258,7 +258,7 @@
 | 248 | 1466 | Reorder Routes to Make All Paths Lead to the City Zero | 22/11 |
 
 
- 721, 127, 126, 934, 1091, 329,1129, 1466, 78           Day-115
+78           Day-115
 90, 46,47, 39, 40, 77, 17, 22, 79, 131                      Day-120
 51, 52, 37, 93, 648, 677, 720, 1268, 676, 70                Day-125
 746, 198, 213, 322, 518, 139,300, 1143, 72, 97            Day-130
