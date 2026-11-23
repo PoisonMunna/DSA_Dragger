@@ -210,24 +210,55 @@
 | 200 | 2406 | Divide Intervals Into Minimum Number of Groups | 29/10 |
 | 201 | 55 | Jump Game | 30/10 |
 | 202 | 45 | Jump Game II | 30/10 |
-| 203 | 134 | Gas Station | 01/11 |
-| 204 | 135 | Candy | 01/11 |
-| 205 | 406 | Queue Reconstruction by Height | 02/11 |
-| 206 | 435 | Non-overlapping Intervals | 02/11 |
-| 207 | 452 | Minimum Number of Arrows to Burst Balloons | 03/11 |
-| 208 | 763 | Partition Labels | 03/11 |
-| 209 | 678 | Valid Parenthesis String | 04/11 |
-| 210 | 1029 | Two City Scheduling | 04/11 |
-| 211 | 1221 | Split a String in Balanced Strings | 05/11 |
-| 212 | 1400 | Construct K Palindrome Strings | 05/11 |
-| 213 | 191 | Number of 1 Bits | 06/11 |
-| 214 | 338 | Counting Bits | 06/11 |
+| 203 | 134 | Gas Station | 31/11 |
+| 204 | 135 | Candy | 31/11 |
+| 205 | 406 | Queue Reconstruction by Height | 01/11 |
+| 206 | 435 | Non-overlapping Intervals | 01/11 |
+| 207 | 452 | Minimum Number of Arrows to Burst Balloons | 02/11 |
+| 208 | 763 | Partition Labels | 02/11 |
+| 209 | 678 | Valid Parenthesis String | 03/11 |
+| 210 | 1029 | Two City Scheduling | 03/11 |
+| 211 | 1221 | Split a String in Balanced Strings | 04/11 |
+| 212 | 1400 | Construct K Palindrome Strings | 04/11 |
+| 213 | 191 | Number of 1 Bits | 05/11 |
+| 214 | 338 | Counting Bits | 05/11 |
+| 215 | 190 | Reverse Bits | 06/11 |
+| 216 | 461 | Hamming Distance | 06/11 |
+| 217 | 477 | Total Hamming Distance | 07/11 |
+| 218 | 201 | Bitwise AND of Numbers Range | 07/11 |
+| 219 | 89 | Gray Code | 08/11 |
+| 220 | 371 | Sum of Two Integers | 08/11 |
+| 221 | 200 | Number of Islands | 09/11 |
+| 222 | 133 | Clone Graph | 09/11 |
+| 223 | 207 | Course Schedule | 10/11 |
+| 224 | 210 | Course Schedule II | 10/11 |
+| 225 | 417 | Pacific Atlantic Water Flow | 11/11 |
+| 226 | 130 | Surrounded Regions | 11/11 |
+| 227 | 695 | Max Area of Island | 12/11 |
+| 228 | 733 | Flood Fill | 12/11 |
+| 229 | 994 | Rotting Oranges | 13/11 |
+| 230 | 542 | 01 Matrix | 13/11 |
+| 231 | 547 | Number of Provinces | 14/11 |
+| 232 | 785 | Is Graph Bipartite? | 14/11 |
+| 233 | 797 | All Paths From Source to Target | 15/11 |
+| 234 | 802 | Find Eventual Safe States | 15/11 |
+| 235 | 841 | Keys and Rooms | 16/11 |
+| 236 | 743 | Network Delay Time | 16/11 |
+| 237 | 787 | Cheapest Flights Within K Stops | 17/11 |
+| 238 | 399 | Evaluate Division | 17/11 |
+| 239 | 684 | Redundant Connection | 18/11 |
+| 240 | 685 | Redundant Connection II | 18/11 |
+| 241 | 721 | Accounts Merge | 19/11 |
+| 242 | 127 | Word Ladder | 19/11 |
+| 243 | 126 | Word Ladder II | 20/11 |
+| 244 | 934 | Shortest Bridge | 20/11 |
+| 245 | 1091 | Shortest Path in Binary Matrix | 21/11 |
+| 246 | 329 | Longest Increasing Path in a Matrix | 21/11 |
+| 247 | 1129 | Shortest Path with Alternating Colors | 22/11 |
+| 248 | 1466 | Reorder Routes to Make All Paths Lead to the City Zero | 22/11 |
 
 
-190, 461, 477, 201, 89        Day-100
-371,200, 133, 207,210, 417, 130, 695, 733, 994              Day-105
-542, 547, 785, 797, 802, 841, 743, 787, 399, 684            Day-110
-685, 721, 127, 126, 934, 1091, 329,1129, 1466, 78           Day-115
+ 721, 127, 126, 934, 1091, 329,1129, 1466, 78           Day-115
 90, 46,47, 39, 40, 77, 17, 22, 79, 131                      Day-120
 51, 52, 37, 93, 648, 677, 720, 1268, 676, 70                Day-125
 746, 198, 213, 322, 518, 139,300, 1143, 72, 97            Day-130
