@@ -256,16 +256,77 @@
 | 246 | 329 | Longest Increasing Path in a Matrix | 21/11 |
 | 247 | 1129 | Shortest Path with Alternating Colors | 22/11 |
 | 248 | 1466 | Reorder Routes to Make All Paths Lead to the City Zero | 22/11 |
-
-
-78           Day-115
-90, 46,47, 39, 40, 77, 17, 22, 79, 131                      Day-120
-51, 52, 37, 93, 648, 677, 720, 1268, 676, 70                Day-125
-746, 198, 213, 322, 518, 139,300, 1143, 72, 97            Day-130
-62, 63, 64,120, 221, 416, 377, 152, 279, 673                Day-135
-1155, 1235, 309, 714, 123, 188, 474, 1049, 494, 91         Day-140
-96, 115, 48, 54,59, 73, 289, 498, 885, 202                  Day-145
-204, 50, 7, 9, 146, 705, 706, 981, 1396                  Day-150
+| 249 | 78 | Subsets | 22/11 |
+| 250 | 90 | Subsets II | 23/11 |
+| 251 | 46 | Permutations | 23/11 |
+| 252 | 47 | Permutations II | 23/11 |
+| 253 | 39 | Combination Sum | 24/11 |
+| 254 | 40 | Combination Sum II | 24/11 |
+| 255 | 77 | Combinations | 24/11 |
+| 256 | 17 | Letter Combinations of a Phone Number | 24/11 |
+| 257 | 22 | Generate Parentheses | 25/11 |
+| 258 | 79 | Word Search | 25/11 |
+| 259 | 131 | Palindrome Partitioning | 25/11 |
+| 260 | 51 | N-Queens | 25/11 |
+| 261 | 52 | N-Queens II | 26/11 |
+| 262 | 37 | Sudoku Solver | 26/11 |
+| 263 | 93 | Restore IP Addresses | 26/11 |
+| 264 | 648 | Replace Words | 26/11 |
+| 265 | 677 | Map Sum Pairs | 27/11 |
+| 266 | 720 | Longest Word in Dictionary | 27/11 |
+| 267 | 1268 | Search Suggestions System | 27/11 |
+| 268 | 676 | Implement Magic Dictionary | 27/11 |
+| 269 | 70 | Climbing Stairs | 28/11 |
+| 270 | 746 | Min Cost Climbing Stairs | 28/11 |
+| 271 | 198 | House Robber | 28/11 |
+| 272 | 213 | House Robber II | 28/11 |
+| 273 | 322 | Coin Change | 29/11 |
+| 274 | 518 | Coin Change II | 29/11 |
+| 275 | 139 | Word Break | 29/11 |
+| 276 | 300 | Longest Increasing Subsequence | 29/11 |
+| 277 | 1143 | Longest Common Subsequence | 30/11 |
+| 278 | 72 | Edit Distance | 30/11 |
+| 279 | 97 | Interleaving String | 30/11 |
+| 280 | 62 | Unique Paths | 30/11 |
+| 281 | 63 | Unique Paths II | 01/12 |
+| 282 | 64 | Minimum Path Sum | 01/12 |
+| 283 | 120 | Triangle | 01/12 |
+| 284 | 221 | Maximal Square | 02/12 |
+| 285 | 416 | Partition Equal Subset Sum | 02/12 |
+| 286 | 377 | Combination Sum IV | 02/12 |
+| 287 | 152 | Maximum Product Subarray | 03/12 |
+| 288 | 279 | Perfect Squares | 03/12 |
+| 289 | 673 | Number of Longest Increasing Subsequence | 03/12 |
+| 290 | 1155 | Number of Dice Rolls With Target Sum | 04/12 |
+| 291 | 1235 | Maximum Profit in Job Scheduling | 04/12 |
+| 292 | 309 | Best Time to Buy and Sell Stock with Cooldown | 04/12 |
+| 293 | 714 | Best Time to Buy and Sell Stock with Transaction Fee | 05/12 |
+| 294 | 123 | Best Time to Buy and Sell Stock III | 05/12 |
+| 295 | 188 | Best Time to Buy and Sell Stock IV | 05/12 |
+| 296 | 474 | Ones and Zeroes | 06/12 |
+| 297 | 1049 | Last Stone Weight II | 06/12 |
+| 298 | 494 | Target Sum | 06/12 |
+| 299 | 91 | Decode Ways | 07/12 |
+| 300 | 96 | Unique Binary Search Trees | 07/12 |
+| 301 | 115 | Distinct Subsequences | 07/12 |
+| 302 | 48 | Rotate Image | 08/12 |
+| 303 | 54 | Spiral Matrix | 08/12 |
+| 304 | 59 | Spiral Matrix II | 08/12 |
+| 305 | 73 | Set Matrix Zeroes | 09/12 |
+| 306 | 289 | Game of Life | 09/12 |
+| 307 | 498 | Diagonal Traverse | 09/12 |
+| 308 | 885 | Spiral Matrix III | 10/12 |
+| 309 | 202 | Happy Number | 10/12 |
+| 310 | 204 | Count Primes | 10/12 |
+| 311 | 43 | Multiply Strings | 11/12 |
+| 312 | 50 | Pow(x, n) | 11/12 |
+| 313 | 7 | Reverse Integer | 11/12 |
+| 314 | 9 | Palindrome Number | 12/12 |
+| 315 | 146 | LRU Cache | 12/12 |
+| 316 | 705 | Design HashSet | 12/12 |
+| 317 | 706 | Design HashMap | 13/12 |
+| 318 | 981 | Time Based Key-Value Store | 13/12 |
+| 319 | 1396 | Design Underground System | 13/12 |
  
 
 ## Leetcode Number
