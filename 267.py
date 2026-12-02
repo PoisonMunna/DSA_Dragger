@@ -1,4 +1,4 @@
-# LeetCode 1268 – Search Suggestions System
+# 1268 – Search Suggestions System
 
 # Optimal Approach: Sorting + Binary Search
 # Complexity: Time: O(N log N + M × N × L), Space: O(N × L)

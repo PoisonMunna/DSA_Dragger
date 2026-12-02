@@ -1,4 +1,4 @@
-# LeetCode 720 – Longest Word in Dictionary
+# 720 – Longest Word in Dictionary
 
 # Optimal Approach: Sorting + Hash Set
 # Complexity: Time: O(N × L + N log N), Space: O(N × L)

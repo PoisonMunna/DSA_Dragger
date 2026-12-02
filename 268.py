@@ -1,4 +1,4 @@
-# LeetCode 676 – Implement Magic Dictionary
+# 676 – Implement Magic Dictionary
 
 # Optimal Approach: Trie (Prefix Tree) + DFS
 # Complexity: Time: O(L) for buildDict, O(26 × L) for search, Space: O(N × L)

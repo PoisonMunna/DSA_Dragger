@@ -1,4 +1,4 @@
-# LeetCode 677 – Map Sum Pairs
+# 677 – Map Sum Pairs
 
 # Optimal Approach: Trie (Prefix Tree) + Hash Map
 # Complexity: Time: O(L) for insert and sum, Space: O(N × L)
